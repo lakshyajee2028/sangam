@@ -51,6 +51,27 @@ button{cursor:pointer;border:0}
 .toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:88px;background:#25242c;color:#fff;padding:11px 16px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:200;max-width:390px;text-align:center}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .splash{position:fixed;inset:0;background:linear-gradient(145deg,#ef3b7b,#6c35df 60%,#2098e6);z-index:500;display:flex;align-items:center;justify-content:center;color:#fff}.splash.hide{animation:fade .5s forwards}@keyframes fade{to{opacity:0;visibility:hidden}}.splash-inner{text-align:center}.gear{font-size:88px;line-height:1;margin-bottom:15px}.splash h1{font-size:36px;margin:0;font-style:italic}.splash h2{font-size:24px;margin:0}.splash p{margin:12px 0 28px;opacity:.9}.splash button{padding:14px 60px;border-radius:30px;background:#fff;color:#e72f74;font-weight:900}
 .notice{padding:12px 14px;border-radius:14px;background:#fff7df;border:1px solid #ffe7a6;color:#755500;font-size:11px;margin-bottom:12px}
+
+.contact-price{font-size:16px!important;color:#6d35df!important;white-space:nowrap}
+.contact-inline{color:#6d35df;font-weight:800}
+.contact-inline.small{font-size:11px}
+.contact-inline::before{content:""}
+.contact-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;background:#f3edff;color:#6d35df;font-size:10px;font-weight:800}
+.location-card{cursor:pointer;transition:.25s ease}
+.location-card:hover{transform:translateY(-2px)}
+.location-pin{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#f3ecff,#e6f4ff);display:grid;place-items:center;color:#7130dc;font-size:22px;flex:0 0 auto}
+.map-mini-btn{background:#eef8f3;color:#10965a;border:1px solid #cdeedc;border-radius:10px;padding:8px 9px;font-size:10px;font-weight:900;white-space:nowrap}
+.map-open-btn{width:34px;height:34px;border-radius:10px;background:#f1f1f6;color:#555;font-weight:900}
+.location-help{font-size:10px;color:#888;margin:7px 3px 0;line-height:1.45}
+.contact-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.contact-action{height:47px;border-radius:14px;font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 7px 16px rgba(30,30,60,.08);transition:transform .2s ease}
+.contact-action:hover{transform:translateY(-2px)}
+.call-action{background:#eaf9f1;color:#0d9959}.sms-action{background:#edf6ff;color:#1974c9}.wa-action{background:#e9fbef;color:#13944e}
+.order-share-box{padding:14px;border-radius:17px;background:linear-gradient(135deg,#f7f3ff,#eff8ff);border:1px solid #e8e2fb;margin:12px 0}
+.order-share-box h4{margin:0 0 7px;font-size:13px}.order-share-box p{margin:0;color:#777;font-size:10px;line-height:1.5}
+.gps-pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#17a965;box-shadow:0 0 0 0 rgba(23,169,101,.5);animation:gpspulse 1.7s infinite}
+@keyframes gpspulse{70%{box-shadow:0 0 0 8px rgba(23,169,101,0)}100%{box-shadow:0 0 0 0 rgba(23,169,101,0)}}
+
 @media(min-width:700px){.app{border-radius:25px;margin:20px auto;min-height:calc(100vh - 40px)}.bottom-nav{position:fixed;bottom:20px;border-radius:0 0 25px 25px}}
 
 
@@ -88,6 +109,27 @@ button{cursor:pointer;border:0}
 @keyframes photoOrb{to{transform:translate(-12px,16px) scale(1.12)}}
 @keyframes livePulse{0%{box-shadow:0 0 0 0 rgba(25,185,107,.5)}70%{box-shadow:0 0 0 8px rgba(25,185,107,0)}100%{box-shadow:0 0 0 0 rgba(25,185,107,0)}}
 @keyframes buttonSweep{0%,58%{left:-45%;opacity:0}65%{opacity:1}88%,100%{left:130%;opacity:0}}
+
+.contact-price{font-size:16px!important;color:#6d35df!important;white-space:nowrap}
+.contact-inline{color:#6d35df;font-weight:800}
+.contact-inline.small{font-size:11px}
+.contact-inline::before{content:""}
+.contact-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;background:#f3edff;color:#6d35df;font-size:10px;font-weight:800}
+.location-card{cursor:pointer;transition:.25s ease}
+.location-card:hover{transform:translateY(-2px)}
+.location-pin{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#f3ecff,#e6f4ff);display:grid;place-items:center;color:#7130dc;font-size:22px;flex:0 0 auto}
+.map-mini-btn{background:#eef8f3;color:#10965a;border:1px solid #cdeedc;border-radius:10px;padding:8px 9px;font-size:10px;font-weight:900;white-space:nowrap}
+.map-open-btn{width:34px;height:34px;border-radius:10px;background:#f1f1f6;color:#555;font-weight:900}
+.location-help{font-size:10px;color:#888;margin:7px 3px 0;line-height:1.45}
+.contact-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.contact-action{height:47px;border-radius:14px;font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 7px 16px rgba(30,30,60,.08);transition:transform .2s ease}
+.contact-action:hover{transform:translateY(-2px)}
+.call-action{background:#eaf9f1;color:#0d9959}.sms-action{background:#edf6ff;color:#1974c9}.wa-action{background:#e9fbef;color:#13944e}
+.order-share-box{padding:14px;border-radius:17px;background:linear-gradient(135deg,#f7f3ff,#eff8ff);border:1px solid #e8e2fb;margin:12px 0}
+.order-share-box h4{margin:0 0 7px;font-size:13px}.order-share-box p{margin:0;color:#777;font-size:10px;line-height:1.5}
+.gps-pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#17a965;box-shadow:0 0 0 0 rgba(23,169,101,.5);animation:gpspulse 1.7s infinite}
+@keyframes gpspulse{70%{box-shadow:0 0 0 8px rgba(23,169,101,0)}100%{box-shadow:0 0 0 0 rgba(23,169,101,0)}}
+
 @media(min-width:700px){.categories{grid-template-columns:repeat(4,1fr)}.cat{min-height:155px}.service-thumb{height:112px}.photo-art.detail{height:300px}}
 @media(max-width:360px){.cat{min-height:145px}.service-thumb{height:102px}.cat-name b{font-size:11px}.cat-name small{display:none}}
 @media(prefers-reduced-motion:reduce){.service-photo,.photo-art img,.photo-art .photo-shine,.service-thumb:before,.primary:after,.purple:after,.pink:after{animation:none!important;transition:none!important}.cat:hover,.trust:hover,.primary:hover,.purple:hover,.pink:hover{transform:none}}
@@ -166,6 +208,27 @@ body{background:radial-gradient(circle at 10% 10%,#dfe8ff 0,#eef0f6 28%,#e9eaf0 
 .categories .cat:nth-child(2n) .service-thumb{background:linear-gradient(135deg,#fff5f8,#eee7ff,#e7f8ff)}
 .categories .cat:nth-child(3n) .service-thumb{background:linear-gradient(135deg,#effff7,#eaf5ff,#f5eaff)}
 .categories .cat:nth-child(4n) .service-thumb{background:linear-gradient(135deg,#fff8ea,#ffeef5,#eeeaff)}
+
+.contact-price{font-size:16px!important;color:#6d35df!important;white-space:nowrap}
+.contact-inline{color:#6d35df;font-weight:800}
+.contact-inline.small{font-size:11px}
+.contact-inline::before{content:""}
+.contact-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;background:#f3edff;color:#6d35df;font-size:10px;font-weight:800}
+.location-card{cursor:pointer;transition:.25s ease}
+.location-card:hover{transform:translateY(-2px)}
+.location-pin{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#f3ecff,#e6f4ff);display:grid;place-items:center;color:#7130dc;font-size:22px;flex:0 0 auto}
+.map-mini-btn{background:#eef8f3;color:#10965a;border:1px solid #cdeedc;border-radius:10px;padding:8px 9px;font-size:10px;font-weight:900;white-space:nowrap}
+.map-open-btn{width:34px;height:34px;border-radius:10px;background:#f1f1f6;color:#555;font-weight:900}
+.location-help{font-size:10px;color:#888;margin:7px 3px 0;line-height:1.45}
+.contact-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.contact-action{height:47px;border-radius:14px;font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 7px 16px rgba(30,30,60,.08);transition:transform .2s ease}
+.contact-action:hover{transform:translateY(-2px)}
+.call-action{background:#eaf9f1;color:#0d9959}.sms-action{background:#edf6ff;color:#1974c9}.wa-action{background:#e9fbef;color:#13944e}
+.order-share-box{padding:14px;border-radius:17px;background:linear-gradient(135deg,#f7f3ff,#eff8ff);border:1px solid #e8e2fb;margin:12px 0}
+.order-share-box h4{margin:0 0 7px;font-size:13px}.order-share-box p{margin:0;color:#777;font-size:10px;line-height:1.5}
+.gps-pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#17a965;box-shadow:0 0 0 0 rgba(23,169,101,.5);animation:gpspulse 1.7s infinite}
+@keyframes gpspulse{70%{box-shadow:0 0 0 8px rgba(23,169,101,0)}100%{box-shadow:0 0 0 0 rgba(23,169,101,0)}}
+
 @media(min-width:700px){.categories{grid-template-columns:repeat(4,1fr)}.cat{min-height:142px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
@@ -311,7 +374,7 @@ function home(){
    <div class="card service-card">
     <div class="service-visual">${serviceArt(service("ac"))}<span class="floating-chip">● VERIFIED SERVICE</span><span class="visual-label">Professional doorstep service</span></div>
     <div class="service-body"><h2>AC Repair & Installation</h2><p>Fast doorstep service for AC repair, installation, servicing and gas refilling.</p>
-      <div class="price-row"><div class="price"><small>Starting From</small><strong>${money(299)}</strong></div><button class="primary" onclick="go('service','ac')">Book Now&nbsp; →</button></div>
+      <div class="price-row"><div class="price"><small>Service Pricing</small><strong class="contact-price">Contact for price</strong></div><button class="primary" onclick="go('service','ac')">Book Now&nbsp; →</button></div>
     </div>
    </div>
    ${recent.length?`<div class="section-title">Recent Bookings</div>${recent.map(bookingMini).join("")}`:""}
@@ -328,7 +391,7 @@ function home(){
 }
 function bookingMini(b){
  const s=service(b.serviceId);
- return `<div class="card booking-card" onclick="openBooking('${b.id}')"><div class="booking-top"><div class="mini-service">${serviceArt(s,true)}</div><div style="flex:1"><h3>${esc(s.name)} Service</h3><p>${esc(b.date)} • ${esc(b.time)}</p><p>${esc(b.address)}</p><span class="status">${esc(b.status)}</span></div><b>${money(b.total)}</b></div></div>`;
+ return `<div class="card booking-card" onclick="openBooking('${b.id}')"><div class="booking-top"><div class="mini-service">${serviceArt(s,true)}</div><div style="flex:1"><h3>${esc(s.name)} Service</h3><p>${esc(b.date)} • ${esc(b.time)}</p><p>${esc(b.address)}</p><span class="status">${esc(b.status)}</span></div><b class="contact-inline">Contact for price</b></div></div>`;
 }
 function servicePage(id){
  const s=service(id);
@@ -343,7 +406,7 @@ function servicePage(id){
       <div class="features">
        <div class="feature"><span>👨‍🔧</span>Expert<br>Technicians</div><div class="feature"><span>💰</span>Affordable<br>Pricing</div><div class="feature"><span>🚚</span>Doorstep<br>Service</div><div class="feature"><span>🛡️</span>Service<br>Warranty</div>
       </div>
-      <div class="price-row"><div class="price"><small>Starting From</small><strong>${money(s.price)}</strong></div><button class="primary" onclick="go('book', '${s.id}')">Book Now&nbsp; →</button></div>
+      <div class="price-row"><div class="price"><small>Service Pricing</small><strong class="contact-price">Contact for price</strong></div><button class="primary" onclick="go('book', '${s.id}')">Book Now&nbsp; →</button></div>
     </div>
    </div>
   </div>
@@ -358,26 +421,27 @@ function bookPage(id){
  return `<div class="screen">
   ${header("Book Service")}
   <div class="form">
-   <div class="card service-body" style="margin-bottom:12px"><div class="booking-top"><div class="mini-service">${serviceArt(s,true)}</div><div><h2 style="font-size:17px;margin:0 0 5px">${esc(s.name)} Repair & Installation</h2><p style="margin:0;color:#777;font-size:11px">Service at your doorstep</p><strong style="color:#7a2edb">${money(s.price)}</strong></div></div></div>
+   <div class="card service-body" style="margin-bottom:12px"><div class="booking-top"><div class="mini-service">${serviceArt(s,true)}</div><div><h2 style="font-size:17px;margin:0 0 5px">${esc(s.name)} Repair & Installation</h2><p style="margin:0;color:#777;font-size:11px">Service at your doorstep</p><strong class="contact-inline">Contact for price</strong></div></div></div>
    <div class="section-title" style="margin-left:0">Select Date & Time</div>
    <div class="date-grid" id="dateGrid">${dateButtons}</div>
    <div class="time-grid" id="timeGrid" style="margin-top:9px">${times.map((t,i)=>`<button class="choice ${i===0?"selected":""}" data-time="${t}" onclick="selectChoice(this,'time')">${t}</button>`).join("")}</div>
    <div class="section-title" style="margin-left:0">Location</div>
-   <div class="card" style="padding:14px;display:flex;gap:10px;align-items:center" onclick="chooseAddress()"><div style="font-size:23px">⌖</div><div style="flex:1"><b>${esc(DB.addresses[0]?.label||"Home")}</b><div style="font-size:11px;color:#777;margin-top:3px" id="addressText">${esc(DB.addresses[0]?.address||"Add your address")}</div></div><b>›</b></div>
+   <div class="card location-card" onclick="chooseAddress()" style="padding:14px;display:flex;gap:10px;align-items:center"><div class="location-pin">⌖</div><div style="flex:1;min-width:0"><b>${esc(DB.addresses[0]?.label||"Home")}</b><div style="font-size:11px;color:#777;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="addressText">${esc(DB.addresses[0]?.address||"Add your address")}</div></div><button class="map-mini-btn" onclick="event.stopPropagation();useCurrentLocation()">Use current</button><button class="map-open-btn" onclick="event.stopPropagation();openSavedLocation()">↗</button></div>
+   <div class="location-help">📍 Use your phone's GPS to save the current location, or tap the card to edit your address.</div>
    <div class="section-title" style="margin-left:0">Customer Details</div>
    <div class="field"><label>Name</label><input id="custName" value="${esc(DB.user.name)}" placeholder="Your full name"></div>
    <div class="field"><label>Phone</label><input id="custPhone" value="${esc(DB.user.phone)}" inputmode="tel" placeholder="10 digit mobile number"></div>
    <div class="field"><label>Add Note (Optional)</label><textarea id="note" maxlength="120" placeholder="Describe your issue..."></textarea></div>
-   <div class="card summary"><div class="summary-line"><span>Service charge</span><b>${money(s.price)}</b></div><div class="summary-line"><span>Visit charge</span><b>${money(0)}</b></div><div class="summary-line total"><span>Total</span><b>${money(s.price)}</b></div></div>
+   <div class="card summary"><div class="summary-line"><span>Service pricing</span><b>Contact after booking</b></div><div class="summary-line"><span>Visit / inspection</span><b>To be confirmed</b></div><div class="summary-line total"><span>Final price</span><b>Shared on contact</b></div></div>
   </div>
-  <div class="sticky-action"><button class="full purple" onclick="confirmBooking('${s.id}')">Confirm Booking &nbsp; →</button><div style="text-align:center;font-size:10px;color:#777;margin-top:8px">🔒 Secure Booking • No Hidden Charges</div></div>
+  <div class="sticky-action"><button class="full purple" onclick="confirmBooking('${s.id}')">Confirm Booking &nbsp; →</button><div style="text-align:center;font-size:10px;color:#777;margin-top:8px">🔒 Secure Booking • Price confirmed after contact</div></div>
  </div>`;
 }
 function bookingsPage(){
  const bs=DB.bookings.slice().reverse();
  return `<div class="screen">${header("My Bookings")}
   <div class="tabs"><button class="tab active">All</button><button class="tab">Upcoming</button><button class="tab">Completed</button></div>
-  <div class="booking">${bs.length?bs.map(b=>`<div class="card booking-card"><div class="booking-top"><div class="mini-service">${service(b.serviceId).icon}</div><div style="flex:1"><h3>${esc(service(b.serviceId).name)} Service</h3><p><b>Order:</b> ${esc(b.id)}</p><p>📅 ${esc(b.date)} &nbsp; ⏰ ${esc(b.time)}</p><p>⌖ ${esc(b.address)}</p><span class="status">${esc(b.status)}</span></div></div><div style="border-top:1px solid #eee;margin-top:12px;padding-top:10px;display:flex;justify-content:space-between;font-size:12px"><span>${new Date(b.createdAt).toLocaleString("en-IN")}</span><b>${money(b.total)}</b></div></div>`).join(""):`<div class="empty"><div class="big">📦</div><h3>No bookings yet</h3><p>Your service orders will appear here.</p><button class="primary" onclick="go('home')">Explore Services</button></div>`}</div>
+  <div class="booking">${bs.length?bs.map(b=>`<div class="card booking-card"><div class="booking-top"><div class="mini-service">${service(b.serviceId).icon}</div><div style="flex:1"><h3>${esc(service(b.serviceId).name)} Service</h3><p><b>Order:</b> ${esc(b.id)}</p><p>📅 ${esc(b.date)} &nbsp; ⏰ ${esc(b.time)}</p><p>⌖ ${esc(b.address)}</p><span class="status">${esc(b.status)}</span></div></div><div style="border-top:1px solid #eee;margin-top:12px;padding-top:10px;display:flex;justify-content:space-between;font-size:12px"><span>${new Date(b.createdAt).toLocaleString("en-IN")}</span><b class="contact-inline">Contact for price</b></div></div>`).join(""):`<div class="empty"><div class="big">📦</div><h3>No bookings yet</h3><p>Your service orders will appear here.</p><button class="primary" onclick="go('home')">Explore Services</button></div>`}</div>
   ${bottom("bookings")}</div>`;
 }
 function offersPage(){
@@ -439,19 +503,45 @@ function confirmBooking(serviceId){
  if(!/^[0-9+ -]{10,15}$/.test(phone)){toast("Please enter a valid phone number");return}
  if(!address){toast("Please add your address");return}
  const s=service(serviceId);
- const booking={id:uid("SDS"),serviceId,date:getSelected("date"),time:getSelected("time"),address,name,phone,note:document.getElementById("note").value.trim(),total:s.price,status:"Confirmed",createdAt:new Date().toISOString()};
+ const booking={id:uid("SDS"),serviceId,date:getSelected("date"),time:getSelected("time"),address,name,phone,note:document.getElementById("note").value.trim(),total:null,priceStatus:"Contact for price",status:"Confirmed",createdAt:new Date().toISOString()};
  DB.user.name=name;DB.user.phone=phone;DB.bookings.push(booking);
  DB.notifications.push({id:uid("N"),title:"Booking Confirmed",text:`${s.name} service booked for ${booking.date} at ${booking.time}.`,createdAt:new Date().toISOString(),read:false});
  saveState();
  openBookingSuccess(booking);
 }
+function sendOrderToWhatsApp(b){
+ const w=window.open(whatsappUrl(b),"_blank");
+ if(!w) toast("Tap WhatsApp below to send the order details");
+}
+function formatBookingMessage(b){
+ const s=service(b.serviceId);
+ return `SANGAM DIAL SERVICE%0A%0AOrder No: ${encodeURIComponent(b.id)}%0AOrder Type: ${encodeURIComponent(s.name + " Service")}%0ACustomer Name: ${encodeURIComponent(b.name)}%0APhone: ${encodeURIComponent(b.phone)}%0ADate: ${encodeURIComponent(b.date)}%0ATime: ${encodeURIComponent(b.time)}%0ALocation: ${encodeURIComponent(b.address)}%0ANote: ${encodeURIComponent(b.note || "None")}%0APrice: Contact for price`;
+}
+function whatsappUrl(b){ return `https://wa.me/919219951830?text=${formatBookingMessage(b)}`; }
+function smsUrl(b){ return `sms:9219951830?body=${formatBookingMessage(b)}`; }
+function callUrl(){ return 'tel:9219951830'; }
+function contactButtons(b){
+ return `<div class="contact-actions">
+   <a class="contact-action call-action" href="${callUrl()}">📞 Call</a>
+   <a class="contact-action sms-action" href="${smsUrl(b)}">💬 Text</a>
+   <a class="contact-action wa-action" target="_blank" rel="noopener" href="${whatsappUrl(b)}">🟢 WhatsApp</a>
+ </div>`;
+}
 function openBookingSuccess(b){
- document.getElementById("sheet").innerHTML=`<div style="text-align:center;padding:15px 4px 7px"><div style="font-size:58px">✅</div><h2 style="margin:9px 0">Booking Confirmed!</h2><p style="color:#777;font-size:12px">Your order has been saved successfully.</p><div class="card" style="padding:13px;text-align:left;margin:14px 0"><div class="summary-line"><span>Order ID</span><b>${esc(b.id)}</b></div><div class="summary-line"><span>Service</span><b>${esc(service(b.serviceId).name)}</b></div><div class="summary-line"><span>Date & Time</span><b>${esc(b.date)} • ${esc(b.time)}</b></div><div class="summary-line"><span>Total</span><b>${money(b.total)}</b></div></div><button class="full purple" onclick="closeModal();go('bookings')">View My Booking</button></div>`;
+ document.getElementById("sheet").innerHTML=`<div style="text-align:center;padding:15px 4px 7px"><div style="font-size:58px">✅</div><h2 style="margin:9px 0">Booking Confirmed!</h2><p style="color:#777;font-size:12px">Your order is saved locally. Choose how you want to contact Sangam.</p>
+ <div class="order-share-box" style="text-align:left"><h4>Order Details</h4><p><b>Order No:</b> ${esc(b.id)}<br><b>Order Type:</b> ${esc(service(b.serviceId).name)} Service<br><b>Customer:</b> ${esc(b.name)}<br><b>Date & Time:</b> ${esc(b.date)} • ${esc(b.time)}<br><b>Location:</b> ${esc(b.address)}<br><b>Price:</b> Contact for price</p></div>
+ ${contactButtons(b)}<button class="full purple" style="margin-top:11px" onclick="closeModal();go('bookings')">View My Booking</button></div>`;
  document.getElementById("modal").classList.add("open");
 }
 function openBooking(id){
  const b=DB.bookings.find(x=>x.id===id);if(!b)return;
- document.getElementById("sheet").innerHTML=`<div class="sheet-head"><h3>Booking Details</h3><button class="close" onclick="closeModal()">×</button></div>${bookingMini(b)}<div class="card" style="padding:13px"><div class="summary-line"><span>Customer</span><b>${esc(b.name)}</b></div><div class="summary-line"><span>Phone</span><b>${esc(b.phone)}</b></div><div class="summary-line"><span>Address</span><b style="max-width:220px;text-align:right">${esc(b.address)}</b></div><div class="summary-line"><span>Note</span><b style="max-width:220px;text-align:right">${esc(b.note||"—")}</b></div></div>`;
+ const s=service(b.serviceId);
+ document.getElementById("sheet").innerHTML=`<div class="sheet-head"><h3>Booking Details</h3><button class="close" onclick="closeModal()">×</button></div>
+ ${bookingMini(b)}
+ <div class="order-share-box"><h4>Order Information</h4><p><b>Order No:</b> ${esc(b.id)}<br><b>Order Type:</b> ${esc(s.name)} Service<br><b>Customer Name:</b> ${esc(b.name)}<br><b>Booking Date:</b> ${esc(b.date)}<br><b>Booking Time:</b> ${esc(b.time)}<br><b>Location:</b> ${esc(b.address)}<br><b>Price:</b> Contact for price</p></div>
+ <div class="card" style="padding:13px"><div class="summary-line"><span>Customer phone</span><b>${esc(b.phone)}</b></div><div class="summary-line"><span>Order status</span><b>${esc(b.status)}</b></div><div class="summary-line"><span>Note</span><b style="max-width:220px;text-align:right">${esc(b.note||"—")}</b></div></div>
+ <h4 style="margin:16px 3px 7px">Contact Sangam</h4>${contactButtons(b)}
+ <button class="full" style="margin-top:9px;background:#eef2f7;color:#333" onclick="openSavedLocation('${esc(b.address)}')">📍 Open Location in Google Maps</button>`;
  document.getElementById("modal").classList.add("open");
 }
 function closeModal(){document.getElementById("modal").classList.remove("open")}
@@ -480,10 +570,25 @@ function editProfile(){
 function saveProfile(){
  DB.user.name=document.getElementById("pName").value.trim()||"User";DB.user.phone=document.getElementById("pPhone").value.trim();DB.user.email=document.getElementById("pEmail").value.trim();saveState();closeModal();render();toast("Profile saved locally");
 }
+function openSavedLocation(addressOverride){
+ const a=addressOverride || DB.addresses[0]?.address;
+ const coords=DB.addresses[0]?.lat && DB.addresses[0]?.lng ? `${DB.addresses[0].lat},${DB.addresses[0].lng}` : null;
+ const query=coords || a || "Sangam Dial Service";
+ window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,"_blank","noopener");
+}
+function useCurrentLocation(){
+ if(!navigator.geolocation){toast("Location is not supported on this device");return}
+ toast("Getting your current location…");
+ navigator.geolocation.getCurrentPosition(pos=>{
+   const lat=Number(pos.coords.latitude.toFixed(6)),lng=Number(pos.coords.longitude.toFixed(6));
+   DB.addresses=[{id:"current",label:"Current Location",address:`GPS Location • ${lat}, ${lng}`,lat,lng}];saveState();render();toast("Current location saved");
+ },err=>{toast(err.code===1?"Location permission denied":"Could not get current location")},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+}
 function chooseAddress(){
  const a=DB.addresses[0]||{label:"Home",address:""};
  document.getElementById("sheet").innerHTML=`<div class="sheet-head"><h3>My Addresses</h3><button class="close" onclick="closeModal()">×</button></div>
  <div class="card" style="padding:14px;margin-bottom:12px"><b>Home</b><div style="font-size:11px;color:#777;margin:5px 0 10px">${esc(a.address||"No address")}</div><button class="purple" style="padding:9px 14px;border-radius:10px" onclick="editAddress()">Edit Address</button></div>
+ <button class="full" style="background:#eef2f7;color:#333;margin-bottom:9px" onclick="useCurrentLocation();closeModal()">📍 Use Current Location</button>
  <button class="full" style="background:#eee;color:#333" onclick="editAddress(true)">+ Add / Replace Address</button>`;
  document.getElementById("modal").classList.add("open");
 }
@@ -497,7 +602,7 @@ function editAddress(){
 function saveAddress(){
  const label=document.getElementById("aLabel").value.trim()||"Home",address=document.getElementById("aAddress").value.trim();
  if(!address){toast("Please enter address");return}
- DB.addresses=[{id:"home",label,address}];saveState();closeModal();render();toast("Address saved");
+ DB.addresses=[{id:"home",label,address,lat:null,lng:null}];saveState();closeModal();render();toast("Address saved");
 }
 function openDataManager(){
  document.getElementById("sheet").innerHTML=`<div class="sheet-head"><h3>My Data</h3><button class="close" onclick="closeModal()">×</button></div>
